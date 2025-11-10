@@ -1,7 +1,16 @@
 # Eel
 
-> [!CAUTION]
-> This project is effectively unmaintained. It has not received regular update in a number of years, and there are no plans by active maintainers for this to change. Please treat this project in that light and use it with careful consideration towards how you will secure and maintain anything you build using it.
+This project was archived by its owner, but I’d like to take over its maintenance.
+Here’s why :)
+
+I really like the idea behind this project. It’s a tiny tool that lets a regular developer build something that feels like a desktop app — without having to dive deep into complex APIs of trendy frameworks just to create a simple screen with a few buttons. The flexibility and beauty still come from the familiar trio: HTML, CSS, and JS.
+
+This would also be part of my open-source debut. It’s a great chance to get involved, do something useful, and learn from the original authors of the library while broadening my experience.
+
+
+So jump in with commits, or just let us know if you spot any issues! :)
+
+
 
 [![PyPI version](https://img.shields.io/pypi/v/Eel?style=for-the-badge)](https://pypi.org/project/Eel/)
 [![PyPi Downloads](https://img.shields.io/pypi/dm/Eel?style=for-the-badge)](https://pypistats.org/packages/eel)
